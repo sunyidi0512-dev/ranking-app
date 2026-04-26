@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 12.1691 14.0781" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Polygon 3" d="M5.41588 0.237001C5.82779 -0.00892769 6.34187 -0.00892765 6.75378 0.237001L11.4813 3.05927C11.8756 3.29468 12.117 3.7202 12.1171 4.17938V9.89911C12.1169 10.358 11.8753 10.7829 11.4813 11.0183L6.75378 13.8415C6.34188 14.0874 5.82778 14.0874 5.41588 13.8415L0.688346 11.0183C0.294168 10.7829 0.0527614 10.3582 0.0526035 9.89911V4.17938C0.0526282 3.72017 0.294059 3.29467 0.688346 3.05927L5.41588 0.237001Z" stroke="url(#paint0_linear_0_717)" stroke-width="0.104361"/>
+<defs>
+<linearGradient id="paint0_linear_0_717" x1="6.08456" y1="-0.101866" x2="6.08456" y2="14.18" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE2BA"/>
+<stop offset="0.28" stop-color="#FFFADC"/>
+<stop offset="1" stop-color="#F1B065"/>
+</linearGradient>
+</defs>
+</svg>
